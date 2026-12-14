@@ -1864,7 +1864,7 @@
       "checksum": "122a70f73105a4e4833ad8109f6775df"
     },
     "app.R": {
-      "checksum": "147f2724e47acaf8fd52c3d8c4d47bb8"
+      "checksum": "31c4e1ef2daaa231497913f9bd8c48dd"
     },
     "ornek_veri.csv": {
       "checksum": "b3fa984a126d0e65c29e7f1d148ec419"
@@ -1895,6 +1895,18 @@
     },
     "R/holt_method.R": {
       "checksum": "08dc271f2661bb17d8ef6a6ddea11752"
+    },
+    "R/inv_abc.R": {
+      "checksum": "c2c97944e9c4e8144b7bad9acd15c751"
+    },
+    "R/inv_discount_newsvendor.R": {
+      "checksum": "45b5bf57871f8d530edbf8dfb79f220a"
+    },
+    "R/inv_eoq_epq.R": {
+      "checksum": "33cb0c8950173495454f57b82bf9ae55"
+    },
+    "R/inv_utils.R": {
+      "checksum": "e01755687d2b53250a63b539754bf95c"
     },
     "R/learning_curve.R": {
       "checksum": "7c60984a22fc7f998dab9d3ad1055f8d"

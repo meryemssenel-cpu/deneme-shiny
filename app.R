@@ -50,6 +50,14 @@ ui <- navbarPage(
     tabPanel("Weighted Factor Rating & Break-Even", loc_factor_be_ui("loc_factor_be")),
     tabPanel("Load-Distance & Centre of Gravity", loc_cog_ui("loc_cog")),
     tabPanel("Single New Facility (Median & Weiszfeld)", loc_single_ui("loc_single"))
+  ),
+  navbarMenu(
+    "Inventory Planning",
+    tabPanel("ABC Analysis", inv_abc_ui("inv_abc")),
+    tabPanel("EOQ & Reorder Point", inv_eoq_ui("inv_eoq")),
+    tabPanel("Production Lot Size (EPQ)", inv_epq_ui("inv_epq")),
+    tabPanel("All-Units Quantity Discount", inv_discount_ui("inv_discount")),
+    tabPanel("Single Period (Newsvendor)", inv_newsvendor_ui("inv_newsvendor"))
   )
 )
 
@@ -78,6 +86,11 @@ server <- function(input, output, session) {
   loc_factor_be_server("loc_factor_be")
   loc_cog_server("loc_cog")
   loc_single_server("loc_single")
+  inv_abc_server("inv_abc")
+  inv_eoq_server("inv_eoq")
+  inv_epq_server("inv_epq")
+  inv_discount_server("inv_discount")
+  inv_newsvendor_server("inv_newsvendor")
 }
 
 shinyApp(ui, server)
