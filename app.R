@@ -26,6 +26,13 @@ ui <- navbarPage(
     tabPanel("MA", box_jenkins_ui("bj_ma", "MA")),
     tabPanel("ARMA", box_jenkins_ui("bj_arma", "ARMA")),
     tabPanel("ARIMA", box_jenkins_ui("bj_arima", "ARIMA"))
+  ),
+  navbarMenu(
+    "Aggregate Planning",
+    "Heuristic Plans",
+    tabPanel("Zero-Inventory (Chase) Plan", ap_heuristics_ui("ap_chase", "chase")),
+    tabPanel("Constant-Workforce (Level) Plan", ap_heuristics_ui("ap_level", "level")),
+    tabPanel("Mixed Plan", ap_heuristics_ui("ap_mixed", "mixed"))
   )
 )
 
@@ -42,6 +49,9 @@ server <- function(input, output, session) {
   box_jenkins_server("bj_ma", "MA")
   box_jenkins_server("bj_arma", "ARMA")
   box_jenkins_server("bj_arima", "ARIMA")
+  ap_heuristics_server("ap_chase", "chase")
+  ap_heuristics_server("ap_level", "level")
+  ap_heuristics_server("ap_mixed", "mixed")
 }
 
 shinyApp(ui, server)

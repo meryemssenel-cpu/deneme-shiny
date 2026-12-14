@@ -1860,8 +1860,20 @@
     ".RData": {
       "checksum": "20e3e73401b1dd0d8978e46a60b3f58b"
     },
+    "ap_test.csv": {
+      "checksum": "122a70f73105a4e4833ad8109f6775df"
+    },
     "app.R": {
-      "checksum": "353e6ac4e2c326d413df3e84f96ef366"
+      "checksum": "c2c5c6763a7b1f7740e2ba39351e9af3"
+    },
+    "ornek_veri.csv": {
+      "checksum": "b3fa984a126d0e65c29e7f1d148ec419"
+    },
+    "R/ap_heuristics.R": {
+      "checksum": "04b8bbe1a4c1ac8dcce7040be4541b46"
+    },
+    "R/ap_utils.R": {
+      "checksum": "dfac0fd40dd5e161ec5654618bf896f6"
     },
     "R/box_jenkins.R": {
       "checksum": "e3bcb86899fd1bbd89c90192bf406bbf"
