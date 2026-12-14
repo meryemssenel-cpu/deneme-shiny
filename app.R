@@ -32,7 +32,24 @@ ui <- navbarPage(
     "Heuristic Plans",
     tabPanel("Zero-Inventory (Chase) Plan", ap_heuristics_ui("ap_chase", "chase")),
     tabPanel("Constant-Workforce (Level) Plan", ap_heuristics_ui("ap_level", "level")),
-    tabPanel("Mixed Plan", ap_heuristics_ui("ap_mixed", "mixed"))
+    tabPanel("Mixed Plan", ap_heuristics_ui("ap_mixed", "mixed")),
+    "----",
+    "Optimization & Disaggregation",
+    tabPanel("Linear Programming (LP)", ap_lp_ui("ap_lp")),
+    tabPanel("Transportation Method", ap_transportation_ui("ap_transport")),
+    tabPanel("Disaggregation (Square-Root Rule)", ap_disaggregation_ui("ap_disagg"))
+  ),
+  navbarMenu(
+    "Facility Layout",
+    tabPanel("From-To Chart", fl_from_to_ui("fl_from_to")),
+    tabPanel("Assignment Model (Hungarian)", fl_assignment_ui("fl_assignment")),
+    tabPanel("Pairwise Exchange (CRAFT)", fl_craft_ui("fl_craft"))
+  ),
+  navbarMenu(
+    "Facility Location",
+    tabPanel("Weighted Factor Rating & Break-Even", loc_factor_be_ui("loc_factor_be")),
+    tabPanel("Load-Distance & Centre of Gravity", loc_cog_ui("loc_cog")),
+    tabPanel("Single New Facility (Median & Weiszfeld)", loc_single_ui("loc_single"))
   )
 )
 
@@ -52,6 +69,15 @@ server <- function(input, output, session) {
   ap_heuristics_server("ap_chase", "chase")
   ap_heuristics_server("ap_level", "level")
   ap_heuristics_server("ap_mixed", "mixed")
+  ap_lp_server("ap_lp")
+  ap_transportation_server("ap_transport")
+  ap_disaggregation_server("ap_disagg")
+  fl_from_to_server("fl_from_to")
+  fl_assignment_server("fl_assignment")
+  fl_craft_server("fl_craft")
+  loc_factor_be_server("loc_factor_be")
+  loc_cog_server("loc_cog")
+  loc_single_server("loc_single")
 }
 
 shinyApp(ui, server)

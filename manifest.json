@@ -1864,19 +1864,34 @@
       "checksum": "122a70f73105a4e4833ad8109f6775df"
     },
     "app.R": {
-      "checksum": "c2c5c6763a7b1f7740e2ba39351e9af3"
+      "checksum": "147f2724e47acaf8fd52c3d8c4d47bb8"
     },
     "ornek_veri.csv": {
       "checksum": "b3fa984a126d0e65c29e7f1d148ec419"
     },
+    "R/ap_disaggregation.R": {
+      "checksum": "f9c1a202e53d96663996de041be18d3d"
+    },
     "R/ap_heuristics.R": {
       "checksum": "04b8bbe1a4c1ac8dcce7040be4541b46"
+    },
+    "R/ap_lp.R": {
+      "checksum": "2b633fc8ce18f740afccec4c373c1aab"
+    },
+    "R/ap_transportation.R": {
+      "checksum": "68b36bde941e1d70839e42d1819681e7"
     },
     "R/ap_utils.R": {
       "checksum": "dfac0fd40dd5e161ec5654618bf896f6"
     },
     "R/box_jenkins.R": {
       "checksum": "e3bcb86899fd1bbd89c90192bf406bbf"
+    },
+    "R/facility_layout.R": {
+      "checksum": "b33de0a672d862562d77952ada313bdf"
+    },
+    "R/facility_location.R": {
+      "checksum": "623566e8a35d05c96445d0db13928ee3"
     },
     "R/holt_method.R": {
       "checksum": "08dc271f2661bb17d8ef6a6ddea11752"
